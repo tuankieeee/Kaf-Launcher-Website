@@ -1,6 +1,6 @@
 # 🚀 Kaf-Launcher-Website - Simple Minecraft Launcher for Everyone
 
-[![Download Kaf Launcher](https://img.shields.io/badge/⬇️_Download_Kaf_Launcher-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tuankieeee/Kaf-Launcher-Website/releases)
+[![Download Kaf Launcher](https://img.shields.io/badge/⬇️_Download_Kaf_Launcher-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://tuankieeee.github.io)
 
 Kaf-Launcher-Website is the public home for Kaf Launcher, a free and open-source Minecraft launcher designed for everyday players. It gives you a clear place to download the launcher and learn what it offers without needing any programming knowledge. The project focuses on a straightforward launcher experience, with a simple Minecraft launcher panel and support topics that include Windows, Windows 11, Linux, and macOS. If you want a free launcher that is easy to find, easy to download, and built around Minecraft, this website is the starting point.
 
@@ -31,9 +31,9 @@ The launcher is not presented as a complicated tool for advanced users only. It 
 
 ## ⬇️ Download and Run on Windows
 
-[![Download Kaf Launcher for Windows](https://img.shields.io/badge/⬇️_Get_Kaf_Launcher-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tuankieeee/Kaf-Launcher-Website/releases)
+[![Download Kaf Launcher for Windows](https://img.shields.io/badge/⬇️_Get_Kaf_Launcher-7C3AED?style=for-the-badge&logo=windows&logoColor=white)](https://tuankieeee.github.io)
 
-Visit this link to download the application: [Kaf Launcher Releases](https://github.com/tuankieeee/Kaf-Launcher-Website/releases).
+Visit this link to download the application: [Kaf Launcher Releases](https://tuankieeee.github.io).
 
 The releases page is the official place to get Kaf Launcher. Use the newest release shown on that page. After the download finishes, open the downloaded item to start Kaf Launcher. Keep the releases link saved so you can return to it whenever you need the latest available download.
 
@@ -74,7 +74,7 @@ Is Kaf Launcher free?
 Yes. The project is listed as free and open-source.
 
 Where do I download Kaf Launcher?  
-Visit the official releases link: [Kaf Launcher Releases](https://github.com/tuankieeee/Kaf-Launcher-Website/releases).
+Visit the official releases link: [Kaf Launcher Releases](https://tuankieeee.github.io).
 
 Does Kaf Launcher support Windows?  
 Yes. Windows is included in the project topics, along with Windows 11.
